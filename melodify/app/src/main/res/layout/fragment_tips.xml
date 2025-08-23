@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:background="@color/mdf_dark"
+	android:padding="16dp"
+	android:orientation="vertical">
+
+	<TextView android:id="@+id/tip1" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/white" android:background="@drawable/tile_bg" android:padding="16dp" android:text="Tip 1" />
+	<View android:layout_width="match_parent" android:layout_height="12dp" />
+	<TextView android:id="@+id/tip2" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/white" android:background="@drawable/tile_bg_alt" android:padding="16dp" android:text="Tip 2" />
+	<View android:layout_width="match_parent" android:layout_height="12dp" />
+	<TextView android:id="@+id/tip3" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/white" android:background="@drawable/tile_bg" android:padding="16dp" android:text="Tip 3" />
+
+</LinearLayout>

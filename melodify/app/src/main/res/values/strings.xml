@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="app_name">Melodify</string>
+	<string name="onboarding_title_1">Discover Music</string>
+	<string name="onboarding_sub_1">Get curated playlists matching your vibe.</string>
+	<string name="onboarding_title_2">Smart AI Recs</string>
+	<string name="onboarding_sub_2">Personalized picks powered by AI.</string>
+	<string name="onboarding_title_3">Connect &amp; Share</string>
+	<string name="onboarding_sub_3">Follow friends and share tracks.</string>
+	<string name="action_next">Next</string>
+	<string name="action_skip">Skip</string>
+	<string name="action_get_started">Get Started</string>
+	<string name="login_title">Welcome Back</string>
+	<string name="login_email">Email</string>
+	<string name="login_password">Password</string>
+	<string name="login_button">Login</string>
+	<string name="nav_home">Home</string>
+	<string name="nav_tips">Tips</string>
+	<string name="nav_goals">Goals</string>
+	<string name="nav_profile">Profile</string>
+</resources>
