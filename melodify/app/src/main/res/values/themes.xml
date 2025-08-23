@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+	<style name="Theme.Melodify" parent="Theme.Material3.Dark.NoActionBar">
+		<item name="android:statusBarColor">@color/mdf_dark</item>
+		<item name="android:navigationBarColor">@color/mdf_dark</item>
+		<item name="colorPrimary">@color/mdf_accent</item>
+		<item name="colorSecondary">@color/mdf_indigo</item>
+	</style>
+
+	<style name="Theme.Melodify.Splash" parent="Theme.SplashScreen">
+		<item name="windowSplashScreenBackground">@drawable/bg_splash</item>
+		<item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+		<item name="postSplashScreenTheme">@style/Theme.Melodify</item>
+	</style>
+</resources>
