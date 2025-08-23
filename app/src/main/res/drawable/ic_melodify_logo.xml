@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M60,10 A50,50 0 1,1 60,110 A50,50 0 1,1 60,10 Z" />
+    
+    <!-- Music Note -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,35 Q47,33 50,35 L50,75 Q50,80 45,80 Q40,80 40,75 Q40,70 45,70 L45,35 Z" />
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,35 L75,30 Q77,30 77,32 L77,70 Q77,75 72,75 Q67,75 67,70 Q67,65 72,65 L72,35 L50,40 L50,35 Z" />
+    
+    <!-- Musical waves -->
+    <path
+        android:fillColor="#8B5CF6"
+        android:pathData="M25,50 Q35,45 45,50 Q55,55 65,50 Q75,45 85,50"
+        android:strokeWidth="2"
+        android:strokeColor="#8B5CF6"
+        android:fillType="nonZero" />
+        
+</vector>
